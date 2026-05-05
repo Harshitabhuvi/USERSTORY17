@@ -1,0 +1,18 @@
+{
+    "total_records": 6,
+    "approved": 3,
+    "rejected": 2,
+    "late": 1,
+    "total_refund": 9000.0,
+    "approval_rate": 50.0,
+    "rejection_reasons": {
+        "Invalid order_id": 1,
+        "Invalid date": 1
+    },
+    "status_distribution": {
+        "APPROVED": 3,
+        "REJECTED": 2,
+        "LATE": 1
+    },
+    "generated_at": "2026-05-05 09:55:58"
+}

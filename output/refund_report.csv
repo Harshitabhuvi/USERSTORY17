@@ -1,0 +1,7 @@
+order_id,status,refund,note
+O001,APPROVED,2000,
+O002,LATE,0,
+O003,APPROVED,3000,
+O010,REJECTED,0,Invalid order_id
+O004,REJECTED,0,Invalid date
+O005,APPROVED,4000,
